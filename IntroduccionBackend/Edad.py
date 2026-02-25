@@ -5,8 +5,8 @@ app=Flask(__name__)
 ## Menor de Edad (Menor a 18 años)
 ## Adulto (Mayor o igual a 18 años y menor a 60 años)
 ## Adulto mayor (Mayor o igual a 60 años)
-@app.route("/edad")
-@app.route("/edad/<int:edad>")
+@app.route("/edades")
+@app.route("/edades/<int:edades>")
 def edades(edad=0):
     if edad<18:
         R="Menor de edad"
